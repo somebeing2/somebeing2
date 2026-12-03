@@ -160,7 +160,6 @@ BBA, Marketing · 2022–2025
 - **First place**, Strategy SIP Off, Daulat Ram College, University of Delhi.
 - **First place**, BoardRoom: The General Management Quiz, IIM Calcutta.
 - **Third place**, Macro Minds Economics Challenge, IIM Calcutta.
-- **Federal Bank Talent Times Award 2025** for academic achievement.
 
 I have 21 top-three finishes and 57 finalist positions in case competitions, quizzes, article-writing contests and policy challenges hosted by institutions including IIM Calcutta, IIM Udaipur, XLRI, FMS Delhi and SPJIMR.
 
