@@ -69,7 +69,6 @@ A financial research assistant designed to work with Indian company annual repor
 
 - Combines dense semantic retrieval and BM25 keyword search using Reciprocal Rank Fusion.
 - Uses an agent to select relevant sources and produce answers with supporting citations.
-- Submitted to a hackathon at IIT Kharagpur.
 
 [Source repository](https://github.com/somebeing2/finsight-india)
 
@@ -79,7 +78,7 @@ A financial research assistant designed to work with Indian company annual repor
 A browser-based analytical workspace for Python, R and SQL.
 
 - Runs analytical workflows in the browser, keeping data client-side.
-- Includes an automatic CSV data profiler and AI-assisted code generation.
+- Includes Excel and CSV import, AI-assisted code generation, a template gallery and a visual query builder.
 - Deployed through a GitHub Actions pipeline.
 
 [Source repository](https://github.com/somebeing2/architect-ide)
@@ -163,7 +162,7 @@ BBA, Marketing · 2022–2025
 - **Third place**, Macro Minds Economics Challenge, IIM Calcutta.
 - **Federal Bank Talent Times Award 2025** for academic achievement.
 
-I have also earned multiple top-three finishes in case competitions, quizzes, article-writing contests and policy challenges hosted by institutions including IIM Calcutta, IIM Udaipur, XLRI, FMS Delhi and SPJIMR.
+I have 21 top-three finishes and 57 finalist positions in case competitions, quizzes, article-writing contests and policy challenges hosted by institutions including IIM Calcutta, IIM Udaipur, XLRI, FMS Delhi and SPJIMR.
 
 ---
 
