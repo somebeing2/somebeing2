@@ -147,7 +147,9 @@ BBA, Marketing · 2022–2025
 
 - **Bloomberg Financial Certifications:** Bloomberg Market Concepts, Finance Fundamentals, Spreadsheet Analysis and Environmental, Social and Governance (ESG).
 - **Oracle Cloud Infrastructure:** 2025 Certified AI Foundations Associate (valid June 2026–June 2028).
-- **Stanford:** Code in Place 2025 (certificate issued).
+- **MIT xPRO:** Postgraduate Program in Data Science and Artificial Intelligence (completed September 2026).
+- **Stanford:** Code in Place 2025.
+- **Stanford:** Probability for AI Certificate of Completion (completed December 3, 2026; non-credit course).
 
 **In progress:** IIM Bangalore FinTech Certificate Programme for Young Professionals, Batch 2.
 
@@ -161,7 +163,7 @@ BBA, Marketing · 2022–2025
 - **First place**, BoardRoom: The General Management Quiz, IIM Calcutta.
 - **Third place**, Macro Minds Economics Challenge, IIM Calcutta.
 
-I have 21 top-three finishes and 57 finalist positions in case competitions, quizzes, article-writing contests and policy challenges hosted by institutions including IIM Calcutta, IIM Udaipur, XLRI, FMS Delhi and SPJIMR.
+I have 21 top-three finishes and 57 finalist positions in case competitions, quizzes, article-writing contests and policy challenges hosted by institutions including IIM Calcutta, IIM Udaipur, XLRI, FMS Delhi, SPJIMR and IIT Kharagpur.
 
 ---
 
