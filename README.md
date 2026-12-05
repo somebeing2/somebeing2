@@ -148,8 +148,8 @@ BBA, Marketing · 2022–2025
 - **Bloomberg Financial Certifications:** Bloomberg Market Concepts, Finance Fundamentals, Spreadsheet Analysis and Environmental, Social and Governance (ESG).
 - **Oracle Cloud Infrastructure:** 2025 Certified AI Foundations Associate (valid June 2026–June 2028).
 - **MIT xPRO:** Postgraduate Program in Data Science and Artificial Intelligence (completed September 2026).
-- **Stanford:** Code in Place 2025.
-- **Stanford:** Probability for AI Certificate of Completion (completed December 3, 2026; non-credit course).
+- **Stanford:** Code in Place 2025 (non-credit course).
+- **Stanford:** Probability for AI (non-credit course).
 
 **In progress:** IIM Bangalore FinTech Certificate Programme for Young Professionals, Batch 2.
 
